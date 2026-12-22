@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xkirins games</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #14152a; color: #eceaf6; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  header p { margin: 0 0 32px; color: #a9a7c4; }
+  .game { display: flex; gap: 16px; align-items: center; background: #1f2040; border-radius: 16px; padding: 16px; margin-bottom: 16px; }
+  .game img { width: 88px; height: 88px; border-radius: 18px; flex: none; }
+  h2 { font-size: 19px; margin: 0 0 2px; }
+  .game p { margin: 0 0 8px; color: #c4c2dc; }
+  a { color: #ffd98a; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>xkirins games</h1>
+    <p data-tr="Android için küçük oyunlar.">Small games for Android.</p>
+  </header>
+
+  <!-- Yeni oyun eklemek için bir <article> bloğunu kopyala. -->
+  <article class="game">
+    <img src="moonbobber.png" alt="Moonbobber icon" width="88" height="88">
+    <div>
+      <h2>Moonbobber</h2>
+      <p data-tr="Göl kenarında huzurlu bir balık tutma oyunu.">A calm, cozy lake fishing game.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.moonbobber.oyun">Google Play</a>
+    </div>
+  </article>
+
+  <article class="game">
+    <img src="trekkins.png" alt="Trekkins icon" width="88" height="88">
+    <div>
+      <h2>Trekkins: Idle RPG</h2>
+      <p data-tr="Takımını kur, canavar avla, diyarları keşfet.">Build your team, hunt monsters, explore the realms.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.trekkins.idlerpg">Google Play</a>
+    </div>
+  </article>
+</main>
+<script>
+  if ((navigator.language || "").toLowerCase().startsWith("tr")) {
+    document.documentElement.lang = "tr";
+    document.querySelectorAll("[data-tr]").forEach(function (e) { e.textContent = e.dataset.tr; });
+  }
+</script>
+</body>
+</html>
